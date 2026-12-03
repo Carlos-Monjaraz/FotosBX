@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">FotosBX+</string>
+
+    <string name="photos_title">Fotos</string>
+    <plurals name="photos_count">
+        <item quantity="one">%1$s foto</item>
+        <item quantity="other">%1$s fotos</item>
+    </plurals>
+    <plurals name="photos_end_of_list">
+        <item quantity="one">Viste %1$s foto</item>
+        <item quantity="other">Viste las %1$s fotos</item>
+    </plurals>
+    <string name="photos_loading">Cargando fotos</string>
+    <string name="photos_empty">No hay fotos para mostrar.</string>
+    <string name="photos_open_detail">ver detalle</string>
+    <string name="photo_deleted">Foto eliminada</string>
+    <string name="photo_delete_error">No se pudo eliminar la foto. Inténtalo de nuevo.</string>
+
+    <string name="photo_detail_title">Foto #%1$d</string>
+    <string name="photo_detail_title_generic">Foto</string>
+    <string name="share_chooser_title">Compartir foto</string>
+    <string name="photo_download_started">Descargando imagen. La verás en tu galería.</string>
+    <string name="photo_download_error">No se pudo descargar la imagen. Inténtalo de nuevo.</string>
+    <string name="photo_download_permission">Permite el acceso al almacenamiento para descargar la imagen.</string>
+
+    <string name="action_retry">Reintentar</string>
+    <string name="action_navigate_back">Regresar</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_download">Descargar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_undo">Deshacer</string>
+
+    <string name="error_connection">No hay conexión a internet. Revisa tu red e inténtalo de nuevo.</string>
+    <string name="error_server">El servidor no respondió como esperábamos. Inténtalo más tarde.</string>
+    <string name="error_not_found">No encontramos lo que buscabas.</string>
+    <string name="error_unknown">Algo salió mal. Inténtalo de nuevo.</string>
+</resources>
