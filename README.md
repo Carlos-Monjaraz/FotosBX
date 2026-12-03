@@ -2,6 +2,12 @@
 
 App de Android que muestra las fotos de [JSONPlaceholder](https://jsonplaceholder.typicode.com/) (`/photos`) en una lista y permite abrir cada una en su página de detalle. Está hecha con Kotlin y Jetpack Compose.
 
+## Capturas
+
+| Lista | Eliminar y deshacer | Detalle | Zoom | Descargar |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/lista.jpg" width="160" alt="Lista de fotos"> | <img src="docs/screenshots/eliminar.jpg" width="160" alt="Foto deslizada para eliminar, con la opción de deshacer"> | <img src="docs/screenshots/detalle.jpg" width="160" alt="Detalle de una foto"> | <img src="docs/screenshots/zoom.jpg" width="160" alt="Detalle con zoom"> | <img src="docs/screenshots/descargar.jpg" width="160" alt="Aviso de descarga de la imagen"> |
+
 ## Funcionalidad solicitada
 
 - **Lista:** muestra todas las fotos, con el título a la izquierda y la imagen a la derecha, redondeada y con borde.
